@@ -1,32 +1,9 @@
-# allegro2moe-api-info
 # allegro2moe
 
-Internal seller automation and listing optimization tool for Allegro marketplace.
+Prywatna aplikacja Google Apps Script do zarządzania ofertami, cenami i stanami magazynowymi na własnym koncie sprzedawcy Allegro.
 
-## Purpose
+**[Aktualna dokumentacja techniczna allegro2moe](https://github.com/systemsalesk/allegro2moe-api-info)** obejmuje funkcje aplikacji, autoryzację OAuth 2.0, zakresy uprawnień REST API i ochronę danych.
 
-This application is used for internal marketplace management tasks, including:
+Ten adres pozostaje dostępny dla odnośników w nagłówku User-Agent aplikacji allegro2moe/1.0.0.
 
-* seller offer management
-* AI-assisted listing optimization
-* title and description enhancement
-* product image synchronization
-* GPSR entity synchronization
-* inventory and pricing automation
-* marketplace content management
-
-## API Usage
-
-The application communicates with the official Allegro REST API using authorized seller credentials.
-
-No public services or public API access are provided.
-
-## Ownership
-
-Private internal seller automation system.
-
-## Contact
-
-For Allegro administrators and API verification purposes only.
-
-This repository is provided exclusively for User-Agent identification and traffic verification.
+Kontakt techniczny: systemsalesk@gmail.com
